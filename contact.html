@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Loving Homes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-paw"></i>
+                    <span>Loving Homes</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About & Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="packages.html" class="nav-link">Packages & Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="advice.html" class="nav-link">Advice & Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link active">Contact Us</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Get in touch with our team to give your dog the luxury experience they deserve</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form-container">
+                        <h2>Send Us a Message</h2>
+                        <p>Fill out the form below and we'll get back to you within 24 hours</p>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="booking">Booking Inquiry</option>
+                                    <option value="packages">Package Information</option>
+                                    <option value="tour">Schedule a Tour</option>
+                                    <option value="emergency">Emergency Contact</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="dogName">Dog's Name</label>
+                                <input type="text" id="dogName" name="dogName" placeholder="Optional">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="dogBreed">Dog's Breed & Age</label>
+                                <input type="text" id="dogBreed" name="dogBreed" placeholder="e.g., Golden Retriever, 3 years">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Tell us about your needs, your dog, and any special requirements..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Date (if booking)</label>
+                                <input type="date" id="preferredDate" name="preferredDate">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferredPackage">Preferred Package (if booking)</label>
+                                <select id="preferredPackage" name="preferredPackage">
+                                    <option value="">Not sure yet</option>
+                                    <option value="day">Day Package</option>
+                                    <option value="classic">Classic Package</option>
+                                    <option value="premium">Premium Package</option>
+                                    <option value="custom">Custom Package</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    Send me updates and special offers
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <span class="checkmark"></span>
+                                    I agree to the terms and conditions and privacy policy *
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info-container">
+                        <div class="contact-info-card">
+                            <h2>Get in Touch</h2>
+                            <div class="contact-methods">
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h3>Phone</h3>
+                                        <p><a href="tel:+85212345678">+852 1234 5678</a></p>
+                                        <span class="contact-hours">Mon-Sun: 7:00 AM - 10:00 PM</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h3>Email</h3>
+                                        <p><a href="mailto:info@lovinghomes.hk">info@lovinghomes.hk</a></p>
+                                        <span class="contact-hours">Response within 24 hours</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h3>WhatsApp</h3>
+                                        <p><a href="https://wa.me/85212345678">+852 1234 5678</a></p>
+                                        <span class="contact-hours">Quick responses available</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h3>Location</h3>
+                                        <p>123 Queen's Road Central<br>Central, Hong Kong</p>
+                                        <span class="contact-hours">By appointment only</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="emergency-contacts">
+                            <h3>Emergency Contacts</h3>
+                            <div class="emergency-list">
+                                <div class="emergency-item">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                    <div>
+                                        <strong>24/7 Emergency Line:</strong>
+                                        <a href="tel:+85212345679">+852 1234 5679</a>
+                                    </div>
+                                </div>
+                                <div class="emergency-item">
+                                    <i class="fas fa-heartbeat"></i>
+                                    <div>
+                                        <strong>On-site Veterinarian:</strong>
+                                        <a href="tel:+85212345680">+852 1234 5680</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-section">
+                            <h3>Follow Us</h3>
+                            <div class="social-links-large">
+                                <a href="#" class="social-link" aria-label="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                    <span>Facebook</span>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <a href="#" class="social-link" aria-label="YouTube">
+                                    <i class="fab fa-youtube"></i>
+                                    <span>YouTube</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container">
+                <h2 class="section-title">Find Us in Hong Kong</h2>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.8604499874!2d114.15861881548458!3d22.281520085335896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3404007f4cc5a3a3%3A0x1a5f4b4c5d5e5f5!2sCentral%2C%20Hong%20Kong!5e0!3m2!1sen!2shk!4v1234567890"
+                            width="100%" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="map-info">
+                        <h3>Getting Here</h3>
+                        <div class="transport-options">
+                            <div class="transport-option">
+                                <i class="fas fa-subway"></i>
+                                <div>
+                                    <h4>MTR</h4>
+                                    <p>Central Station (Exit A) - 5 minute walk</p>
+                                </div>
+                            </div>
+                            <div class="transport-option">
+                                <i class="fas fa-bus"></i>
+                                <div>
+                                    <h4>Bus</h4>
+                                    <p>Routes 15, 15C, 5B - Queen's Road Central</p>
+                                </div>
+                            </div>
+                            <div class="transport-option">
+                                <i class="fas fa-car"></i>
+                                <div>
+                                    <h4>Car</h4>
+                                    <p>Limited parking available, please call ahead</p>
+                                </div>
+                            </div>
+                            <div class="transport-option">
+                                <i class="fas fa-taxi"></i>
+                                <div>
+                                    <h4>Taxi</h4>
+                                    <p>Easily accessible from all parts of Hong Kong</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="office-hours">
+            <div class="container">
+                <h2 class="section-title">Office Hours</h2>
+                <div class="hours-grid">
+                    <div class="hours-card">
+                        <h3>Reception & Tours</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span class="day">Monday - Friday</span>
+                                <span class="time">8:00 AM - 8:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="day">Saturday - Sunday</span>
+                                <span class="time">7:00 AM - 9:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span class="day">Public Holidays</span>
+                                <span class="time">7:00 AM - 9:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hours-card">
+                        <h3>Dog Drop-off & Pick-up</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span class="day">Daily</span>
+                                <span class="time">7:00 AM - 10:00 PM</span>
+                            </div>
+                            <div class="hours-item note">
+                                <i class="fas fa-info-circle"></i>
+                                <span>After-hours drop-off available by prior arrangement</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hours-card">
+                        <h3>Emergency Services</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span class="day">24/7</span>
+                                <span class="time">Always Available</span>
+                            </div>
+                            <div class="hours-item note">
+                                <i class="fas fa-phone"></i>
+                                <span>Emergency line: +852 1234 5679</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-quick">
+            <div class="container">
+                <h2 class="section-title">Quick Questions</h2>
+                <div class="quick-faq">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How far in advance should I book?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We recommend booking at least 2 weeks in advance, especially during peak seasons (holidays, summer). Last-minute bookings may be available depending on availability.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I visit the facility before booking?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! We encourage tours of our facility. Please call us to schedule a convenient time. Tours are available daily between 10 AM - 6 PM.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What payment methods do you accept?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We accept cash, credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers. Payment is required at the time of check-in.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-paw"></i>
+                        <span>Loving Homes</span>
+                    </div>
+                    <p>Premium dog hotel in Hong Kong providing luxury accommodation and exceptional care for your beloved pets.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="packages.html">Packages & Pricing</a></li>
+                        <li><a href="advice.html">Advice & Support</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Dog Boarding</li>
+                        <li>Day Care</li>
+                        <li>Grooming & Spa</li>
+                        <li>Training</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +852 1234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@lovinghomes.hk</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Central, Hong Kong</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Loving Homes. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
